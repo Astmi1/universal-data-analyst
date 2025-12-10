@@ -1,0 +1,14 @@
+# środowisko wirtualne
+venv/
+.venv/
+
+# zmienne środowiskowe
+.env
+
+# cache pythona
+__pycache__/
+*.pyc
+
+# bazy danych i inne pliki
+chroma_db/
+data/
